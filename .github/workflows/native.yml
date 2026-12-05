@@ -77,8 +77,7 @@ jobs:
           UPLOAD_KEY_ALIAS: androiddebugkey
           UPLOAD_KEY_PASSWORD: android
         run: |
-          curl -fsSL --retry 5 -o "$UPLOAD_STORE_FILE" \
-            https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/main/SquirrelGo-Apps/lsd-suite/android/app/debug.keystore
+          cp android/debug.keystore "$UPLOAD_STORE_FILE"
           keytool -list -keystore "$UPLOAD_STORE_FILE" -storepass android -alias androiddebugkey > /dev/null
           # Also write the path into local.properties (the build already reads
           # upload.storeFile from there) so a Gradle configuration cache from
