@@ -94,7 +94,3 @@ languages the pipeline can read.
 The **From** and **To** menus in the GUI and the web app list every language
 squirrelator can translate today. Calling `translate()` with a language it
 doesn't know returns the current list.
-
-## Provenance
-
-This repository was copied from [squirelworks/squirrelator](https://github.com/squirelworks/squirrelator) at `50dd2a46a61cfbded55fb5a287dcbfeceaede30f` on 2026-12-05. Older history lives there.

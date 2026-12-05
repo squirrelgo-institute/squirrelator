@@ -116,7 +116,7 @@ jobs:
   # draft. With the APK signing key in secrets (APK_KEYSTORE_BASE64,
   # APK_STORE_PASSWORD, APK_KEY_ALIAS, APK_KEY_PASSWORD) it's release-signed;
   # without it, the build fetches LanguageStudentDesk's shared debug
-  # keystore (SquirrelGo-Apps/lsd-suite/android/app/debug.keystore on main)
+  # keystore (archive/webview/lsd-suite/app/debug.keystore on main)
   # and signs with the same key as the SquirrelGo release APKs, so a newer
   # APK installs over an older one. The Play upload key is never used here.
   apk:
@@ -188,7 +188,7 @@ jobs:
           else
             # Same shared debug key as LanguageStudentDesk's release APKs.
             curl -fsSL --retry 5 -o "$RUNNER_TEMP/apk.keystore" \
-              https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/main/SquirrelGo-Apps/lsd-suite/android/app/debug.keystore
+              https://raw.githubusercontent.com/squirrelgo-institute/LanguageStudentDesk/main/archive/webview/lsd-suite/app/debug.keystore
             keytool -list -keystore "$RUNNER_TEMP/apk.keystore" -storepass android -alias androiddebugkey > /dev/null
             {
               echo "UPLOAD_STORE_FILE=$RUNNER_TEMP/apk.keystore"
