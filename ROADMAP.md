@@ -5,9 +5,9 @@ phase's foundations have merged. Tick a box when the PR that finishes it
 merges, and name the PR on the line. Status as of 2026-11-14, with `data/`
 at squirrel-lang-data **v0.1.5** (#49). Every unticked box is open for the
 next agent (Cursor or Codex). The platform handoff brief is LanguageStudentDesk's
-[`docs/HANDOFF.md`](https://github.com/squirelworks/LanguageStudentDesk/blob/main/docs/HANDOFF.md),
+[`docs/HANDOFF.md`](https://github.com/squirrelgo-institute/LanguageStudentDesk/blob/main/docs/HANDOFF.md),
 and the suggested order, risks and working lessons are in its
-[`docs/FUTURE-WORK.md`](https://github.com/squirelworks/LanguageStudentDesk/blob/main/docs/FUTURE-WORK.md).
+[`docs/FUTURE-WORK.md`](https://github.com/squirrelgo-institute/LanguageStudentDesk/blob/main/docs/FUTURE-WORK.md).
 Open issues: #25 (phone app) and #26 (Pipeline vs Rules coverage).
 
 How to work, learned the hard way: open **few, sizeable PRs here, one theme
