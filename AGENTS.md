@@ -11,7 +11,7 @@ conflicts work is in `.github/MERGING.md`.
    target or one UI change. Mixed PRs are held.
 2. **Share, don't fork.** Language content (meanings, sentences, word banks,
    glosses, language rules, programming keyword maps) lives in
-   `squirelworks/squirrel-lang-data`, pulled in as a submodule at `data/`.
+   `squirrelgo-institute/squirrel-lang-data`, pulled in as a submodule at `data/`.
    Never keep or edit a copy here. Data changes are a PR to the data repo,
    then a separate PR here that bumps the submodule to a commit on its `main`.
 3. **Data before shells.** Engine code reads data files. It doesn't hardcode

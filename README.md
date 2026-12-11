@@ -48,7 +48,7 @@ git submodule update --init   # the language data, at data/
 ```
 
 The language data comes from
-[squirrel-lang-data](https://github.com/squirelworks/squirrel-lang-data),
+[squirrel-lang-data](https://github.com/squirrelgo-institute/squirrel-lang-data),
 pinned as a submodule at `data/`. To use another checkout instead (LSD hands
 squirrelator its own), set `SQUIRREL_LANG_DATA` to its path.
 

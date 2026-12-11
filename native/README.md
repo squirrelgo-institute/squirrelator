@@ -2,7 +2,7 @@
 
 The phone app and the desktop app, built from one set of screens. Same plan
 as LanguageStudentDesk's
-[decision 0001](https://github.com/squirelworks/LanguageStudentDesk/blob/main/docs/decisions/0001-native-apps.md):
+[decision 0001](https://github.com/squirrelgo-institute/LanguageStudentDesk/blob/main/docs/decisions/0001-native-apps.md):
 Kotlin with Compose Multiplatform, where Android and desktop are two builds of
 the same code. See issue #25.
 
@@ -63,11 +63,11 @@ uploads nothing.
 
 Each squirrelator release has the phone app as `Squirrelator.apk`. The
 newest one is always at
-<https://github.com/squirelworks/squirrelator/releases/latest/download/Squirrelator.apk>.
+<https://github.com/squirrelgo-institute/squirrelator/releases/latest/download/Squirrelator.apk>.
 Copy it to the phone, tap it and allow installing from that app when Android
 asks. It needs Android 7.0 or newer. Releases are signed with the APK signing
-key when the repo has one in its secrets (`APK_KEYSTORE_BASE64`,
-`APK_STORE_PASSWORD`, `APK_KEY_ALIAS`, `APK_KEY_PASSWORD`). Without it they
+key when the repo has one in its secrets (`UPLOAD_KEYSTORE_BASE64`,
+`UPLOAD_STORE_PASSWORD`, `UPLOAD_KEY_ALIAS`, `UPLOAD_KEY_PASSWORD`). Without it they
 are signed with LanguageStudentDesk's shared debug key (the same one the
 SquirrelGo release APKs use), so a new release installs over an earlier one.
 Never the Play upload key.
@@ -76,7 +76,7 @@ Never the Play upload key.
 
 A test APK is built by hand on GitHub, so you don't need any of the tools above.
 
-1. Open [Actions, Native test APK](https://github.com/squirelworks/squirrelator/actions/workflows/native-test-apk.yml)
+1. Open [Actions, Native test APK](https://github.com/squirrelgo-institute/squirrelator/actions/workflows/native-test-apk.yml)
    and press **Run workflow** (leave the branch on `main`), then **Run workflow** again.
 2. Wait for the run to get a green tick, about 5 to 10 minutes. Open the run.
 3. Under **Artifacts** at the bottom, download `Squirrelator-test-…`. GitHub
